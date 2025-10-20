@@ -1,0 +1,7 @@
+[Section Information]
+Version=1.0
+Entry=4
+Group1=.textf(00300)
+Group2=.const,.text,.RLIB,.SLIB,.constf,.data,.sdata,PFDL_COD(03000)
+Group3=.dataR,.bss(FF700)
+Group4=.sdataR,.sbss(FFE20)

@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "iodefine.h": "c",
+        "subroutins.h": "c",
+        "led.h": "c",
+        "uart.h": "c"
+    }
+}
